@@ -22,7 +22,7 @@
 include *.py *.sh
 include *.rst
 include *.txt
-include .coveragerc .travis.yml pytest.ini
+include .coveragerc pytest.ini
 include .editorconfig
 include docs/*.rst docs/*.py docs/Makefile docs/requirements.txt
 include .lgtm
